@@ -1,25 +1,11 @@
 {
-  "date": "25/11/2026",
+  "date": "02/12/2026",
   "jiraBase": "https://jiracloudae.atlassian.net",
   "projects": [
     {
-      "id": "novo3",
-      "name": "Novo Terminal 7.7.1",
-      "pct": 99,
-      "dl1": "27/11/2026",
-      "dl2": "",
-      "dl3": "",
-      "st": "Em andamento",
-      "color": "#1B6EF3",
-      "farol": "prazo",
-      "jira": "",
-      "jl": "",
-      "owner": "Wagner"
-    },
-    {
       "id": "novo4",
       "name": "Novo Terminal 7.8.0 (Melhorias)",
-      "pct": 25,
+      "pct": 80,
       "dl1": "18/12/2026",
       "dl2": "",
       "dl3": "",
@@ -33,16 +19,16 @@
     {
       "id": "itsm",
       "name": "Proc - Hub Sugestões/Demandas",
-      "pct": 50,
+      "pct": 70,
       "dl1": "28/08/2026",
-      "dl2": "04/12/26",
+      "dl2": "07/01/27",
       "dl3": "",
       "dl1_done": false,
       "dl2_done": false,
       "dl3_done": false,
       "st": "Em andamento",
       "color": "#16A34A",
-      "farol": "atencao",
+      "farol": "prazo",
       "jira": "/projects/PRC/boards/982",
       "jl": "PRC-982",
       "owner": "Natan"
@@ -78,8 +64,22 @@
     {
       "id": "novo5",
       "name": "Proc - Aud. Ader. Preench. Campos ",
-      "pct": 95,
+      "pct": 100,
       "dl1": "27/11/2026",
+      "dl2": "",
+      "dl3": "",
+      "st": "Concluído",
+      "color": "#1B6EF3",
+      "farol": "prazo",
+      "jira": "",
+      "jl": "",
+      "owner": "Natan"
+    },
+    {
+      "id": "novo3",
+      "name": "Auditorias - Execução das auditorias de preenchimento",
+      "pct": 20,
+      "dl1": "30/12/2026",
       "dl2": "",
       "dl3": "",
       "st": "Em andamento",
@@ -437,17 +437,6 @@
               "obs": ""
             }
           ]
-        }
-      ]
-    },
-    "novo3": {
-      "title": "Novo Terminal 7.0.0",
-      "subtitle": "",
-      "note": "",
-      "groups": [
-        {
-          "label": "",
-          "tasks": []
         }
       ]
     }
